@@ -28,7 +28,7 @@ Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
 [Link to Board](https://github.com/DevenderSarda/ASE-Lab-Assignments/milestones#boards?repos=79690395)
 
-
+[Link to Analytics Graph](https://github.com/DevenderSarda/ASE-Lab-Assignments/milestones#reports?report=burndown&milestoneId=2269248)
 
 
 
