@@ -30,6 +30,13 @@ Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
 [Link to Analytics Graph](https://github.com/DevenderSarda/ASE-Lab-Assignments/milestones#reports?report=burndown&milestoneId=2269248)
 
+***
+
+**Question 3:** Create Wiki page.
+
+Create a wiki page for your lab assignment through Github.
+
+**Answer:**  [Lab1 - Wiki Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/wiki/Lab-Assignment-1)
 
 
 
