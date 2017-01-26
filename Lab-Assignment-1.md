@@ -38,5 +38,19 @@ Create a wiki page for your lab assignment through Github.
 
 **Answer:**  [Lab1 - Wiki Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/wiki/Lab-Assignment-1)
 
+***
+
+**Question 4:** Create GitHub Account.
+
+Create a repository in remote Github. Clone it to local machine.
+
+Create 2 (Source and Documentation) directories in local github. Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.
+
+**Answer:**
+
+![Local Windows GitHub](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/LabAssignment%201/Documentation/LocalGitHub.png)
+
+[Lab Assignment Source and Documentation](https://github.com/DevenderSarda/ASE-Lab-Assignments/tree/master/LabAssignment%201)
+
 
 
