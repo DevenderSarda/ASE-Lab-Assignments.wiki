@@ -15,6 +15,19 @@ A user can create an account and add friends using their mobile number or email 
 
 **Answer:**
 
+[Class Diagram of Chat Application](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/LabAssignment%201/Documentation/Chat%20Application.png)
+
+![](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/LabAssignment%201/Documentation/Chat%20Application.png)
+
+***
+**Question 2 :** Create ZenHub Tool Account.
+
+Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
+
+**Answer:**
+
+
+
 
 
 
