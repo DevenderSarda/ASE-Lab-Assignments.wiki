@@ -24,9 +24,21 @@
 ![Home Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/WireFrames-Home.png)
 
 ***
-**Question 2 :** Login: Create 2 buttons login, register. On clicking register button, page needs to transition to register page. On clicking login, it navigates to home page
+**Question 2 :** Login: Create 2 buttons login, register.
+
+* On clicking register button, page needs to transition to register page.
+* On clicking login, it navigates to home page
 
 **Answer:**
+
+[Application - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-LoginPage.png)
+
+![Application - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-LoginPage.png)
+
+
+[Application - Home Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-HomePage.png)
+
+![Application - Home Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-HomePage.png)
 
 
 ***
@@ -36,12 +48,22 @@
 
 **Answer:** 
 
+[Application - Registration Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-RegistrationPage.png)
+
+![Application - Registration Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-RegistrationPage.png)
+
 
 ***
 
 **Question 4:** Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places.Location should have auto complete feature for input.
 
 **Answer:**
+
+
+[Application - Home Page Auto Complete](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-Location-AutoComplete.png)
+
+![Application - Home Page Auto Complete](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-Location-AutoComplete.png)
+
 
 ***
 
@@ -63,5 +85,29 @@
 
 ![Home JS](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/JSLint-Homejs.png)
 
+***
 
+**Question 6:** Use LocalStorage to store the details of the users.
+
+**Answer:**
+
+Inserted multiple values in local storage with an image for each registration. Please refer screenshot
+
+[Local Storage](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-LocationStorage.png)
+
+![Local Storage](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Application-LocationStorage.png)
+
+***
+
+**Validations in Registration and Login Pages**
+
+[Registration Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/RegistrationPage-DataValidations.png)
+
+![Registration Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/RegistrationPage-DataValidations.png)
+
+[Login Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/LoginPage-DataValidations.png)
+
+![Login Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/LoginPage-DataValidations.png)
+
+***
 
