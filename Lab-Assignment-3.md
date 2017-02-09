@@ -27,7 +27,7 @@ Added Login to Web application using OAuth 2.0 service - Facebook API.
 
 2) Client Side Mash Up
 
-MashUp Application with three web services - Used Google Text Search, Google Text to Speech and YouTube Data Api to show top 10 videos based on keyword searched. 
+MashUp Application with three web services - Used Google Text Search, Google Text to Speech and YouTube Data Api to show top 10 videos based on keyword searched.
 
 [MashUp Home Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-ApiScreen.png)
 
@@ -36,7 +36,6 @@ MashUp Application with three web services - Used Google Text Search, Google Tex
 [MashUp - Screen1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-YouTubeResults1.png)
 
 ![MashUp - Screen1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-YouTubeResults1.png)
-
 
 [MashUp - Screen2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-YouTubeResults2.png)
 
@@ -60,9 +59,15 @@ MashUp Application with three web services - Used Google Text Search, Google Tex
 
 ***
 
-4) Code Quality: Check the quality of your code usingJavaScript Code Quality ToolJSLint
+4) Code Quality: Check the quality of your code using JavaScript Code Quality ToolJSLint
 
-**Answer:**
+[JSLint - FBLogin](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/JSLint%20-%20FBLoginJS.png)
+
+![JSLint - FBLogin](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/JSLint%20-%20FBLoginJS.png)
+
+[JSLint - MashUpJS](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/JSLint%20-%20MashUpJS.png)
+
+![JSLint - MashUpJS](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/JSLint%20-%20MashUpJS.png)
 
 ***
 
@@ -72,8 +77,8 @@ MashUp Application with three web services - Used Google Text Search, Google Tex
 
 ![Registration Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/RegistrationPage-DataValidations.png)
 
-[Login Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/LoginPage-DataValidations.png)
+[Login Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/LoginPage-DataValidations.png)
 
-![Login Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/LoginPage-DataValidations.png)
+![Login Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/LoginPage-DataValidations.png)
 
 ***
