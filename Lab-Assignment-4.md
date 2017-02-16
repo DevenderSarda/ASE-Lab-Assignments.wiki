@@ -23,6 +23,10 @@ Distinct Map Services added in the application:
 
 ![Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Application_Icon.jpg)
 
+[Google Maps Android API](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GoogleMapAPI_Key.png)
+
+![Google Maps Android API](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GoogleMapAPI_Key.png)
+
 [Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Icon.jpg)
 
 ![Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Icon.jpg)
@@ -72,3 +76,12 @@ Distinct Map Services added in the application:
 ![Styled Map - Retro View](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Retro_Map.jpg)
 
 ***
+Smart watch application - Android Wear Map
+
+[Smart Watch Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/SmartWatch_Icon.JPG)
+
+![Smart Watch Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/SmartWatch_Icon.JPG)
+
+[Smart Watch MashUp Maps](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/SmartWatch_Map.JPG)
+
+![Smart Watch MashUp Maps](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/SmartWatch_Map.JPG)
