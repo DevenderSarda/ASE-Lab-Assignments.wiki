@@ -1,4 +1,4 @@
-**ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 3**
+**ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 4**
 
 **Name: DEVENDER SARDA**
 
@@ -7,13 +7,19 @@
 **UMKC Student ID: 16243492**
 ***
 
-1) OAuth Login & Registration
+Created an Android Phone and smart watch application [MashUp Maps, Android Wear Map] using Google Maps API. Added functionality to help user register and login in the application to use 5 different and distinct map services provided by Google Maps API.
 
-Added Login to Web application using OAuth 2.0 service - Facebook API.
+Distinct Map Services added in the application:
 
-[MashUp - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-LoginPage.png)
+1. Basic Map - Launches a map.
+2. Circles - Demonstrates how to add Circles to a map.
+3. Ground Overlays - Demonstrates how to add a GroundOverlay to a map.
+4. Street View Panorama and Map - Demonstrates how to show a Street View panorama and map.
+5. Styled Map - Demonstrates how to style a map.
 
-![MashUp - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-LoginPage.png)
+[Basic Map - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Basic_Map.jpg)
+
+![Basic Map - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Basic_Map.jpg)
 
 [MashUp - FBCredentials](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-FBCredentials.png)
 
