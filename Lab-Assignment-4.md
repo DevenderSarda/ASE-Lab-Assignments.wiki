@@ -55,9 +55,9 @@ Distinct Map Services added in the application:
 
 ![Ground Overlays Map 1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverLay_1.jpg)
 
-[Ground Overlays Map 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverLay_2.jpg)
+[Ground Overlays Map 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverlay_2.jpg)
 
-![Ground Overlays Map 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverLay_2.jpg)
+![Ground Overlays Map 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverlay_2.jpg)
 
 [Street and Panorama Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Panorama_2.jpg)
 
