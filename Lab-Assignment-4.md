@@ -17,74 +17,58 @@ Distinct Map Services added in the application:
 4. Street View Panorama and Map - Demonstrates how to show a Street View panorama and map.
 5. Styled Map - Demonstrates how to style a map.
 
-[Basic Map - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Basic_Map.jpg)
-
-![Basic Map - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Basic_Map.jpg)
-
-[MashUp - FBCredentials](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-FBCredentials.png)
-
-![MashUp - FBCredentials](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-FBCredentials.png)
-
-[MashUp - FBGrantAccess](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-FBGrantAccess.png)
-
-![MashUp - FBGrantAccess](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-FBGrantAccess.png)
-
 ***
 
-2) Client Side Mash Up
+[Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Application_Icon.jpg)
 
-MashUp Application with three web services - Used Google Text Search, Google Text to Speech and YouTube Data Api to show top 10 videos based on keyword searched.
+![Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Application_Icon.jpg)
 
-[MashUp Home Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-ApiScreen.png)
+[Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Icon.jpg)
 
-![MashUp Home Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-ApiScreen.png)
+![Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Icon.jpg)
 
-[MashUp - Screen1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-YouTubeResults1.png)
+[Login Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Login_2.jpg)
 
-![MashUp - Screen1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-YouTubeResults1.png)
+![Login Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Login_2.jpg)
 
-[MashUp - Screen2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-YouTubeResults2.png)
+[Login Validation Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Login_Validation.jpg)
 
-![MashUp - Screen2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/MashUp-YouTubeResults2.png)
+![Login Validation Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Login_Validation.jpg)
 
-***
+[Register Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Register.jpg)
 
-3) Design a good UI using a wireframe tool.
+![Register Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Register.jpg)
 
-[WireFrame - LoginPage](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/WireFrame-LoginPage.png)
+[Maps MashUp Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/MashUp_List.jpg)
 
-![WireFrame - LoginPage](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/WireFrame-LoginPage.png)
+![Maps MashUp Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/MashUp_List.jpg)
 
-[WireFrame - FBAuthentication](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/Wireframe-FBLogin.png)
+[Basic Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Basic_Map1.jpg)
 
-![WireFrame - FBAuthentication](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/Wireframe-FBLogin.png)
+![Basic Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Basic_Map1.jpg)
 
-[WireFrame - MashUp](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/WireFrame-YouTube_MashUp.png)
+[Circles Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Circles_Maps.jpg)
 
-![WireFrame - MashUp](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/WireFrame-YouTube_MashUp.png)
+![Circles Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Circles_Maps.jpg)
 
-***
+[Ground Overlays Map 1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverLay_1.jpg)
 
-4) Code Quality: Check the quality of your code using JavaScript Code Quality ToolJSLint
+![Ground Overlays Map 1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverLay_1.jpg)
 
-[JSLint - FBLogin](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/JSLint%20-%20FBLoginJS.png)
+[Ground Overlays Map 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverLay_2.jpg)
 
-![JSLint - FBLogin](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/JSLint%20-%20FBLoginJS.png)
+![Ground Overlays Map 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverLay_2.jpg)
 
-[JSLint - MashUpJS](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/JSLint%20-%20MashUpJS.png)
+[Street and Panorama Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Panorama_2.jpg)
 
-![JSLint - MashUpJS](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/JSLint%20-%20MashUpJS.png)
+![Street and Panorama Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Panorama_2.jpg)
 
-***
+[Styled Map - Night View](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Night_Map.jpg)
 
-**Validations in Registration and Login Pages**
+![Styled Map - Night View](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Night_Map.jpg)
 
-[Registration Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/RegistrationPage-DataValidations.png)
+[Styled Map - Retro View](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Retro_Map.jpg)
 
-![Registration Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/RegistrationPage-DataValidations.png)
-
-[Login Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/LoginPage-DataValidations.png)
-
-![Login Validations](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%203/Documentation/LoginPage-DataValidations.png)
+![Styled Map - Retro View](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Retro_Map.jpg)
 
 ***
