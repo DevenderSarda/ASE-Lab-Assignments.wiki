@@ -7,81 +7,68 @@
 **UMKC Student ID: 16243492**
 ***
 
-Created an Android Phone and smart watch application [MashUp Maps, Android Wear Map] using Google Maps API. Added functionality to help user register and login in the application to use 5 different and distinct map services provided by Google Maps API.
+Created an Android Phone and smart watch application [Google Locate Me, Android Wear Map] using Google Maps API. Added functionality to help user register by giving details like Name, Email, User Image, Location Image (Surroundings), User location.
 
-Distinct Map Services added in the application:
-
-1. Basic Map - Launches a map.
-2. Circles - Demonstrates how to add Circles to a map.
-3. Ground Overlays - Demonstrates how to add a GroundOverlay to a map.
-4. Street View Panorama and Map - Demonstrates how to show a Street View panorama and map.
-5. Styled Map - Demonstrates how to style a map.
+When the user logs in the application, user is pin-pointed to home location on google maps and also shows the profile image and location image which was provided during registration. User can switch the image to either location or user image and has control over transparency of the image
 
 ***
 
-[Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Application_Icon.jpg)
+[Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/applicationicon.png)
 
-![Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Application_Icon.jpg)
+![Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/applicationicon.png)
 
 [Google Maps Android API](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GoogleMapAPI_Key.png)
 
 ![Google Maps Android API](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GoogleMapAPI_Key.png)
 
-[Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Icon.jpg)
+[Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Application_Screen.jpg)
 
-![Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Icon.jpg)
+![Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Application_Screen.jpg)
 
-[Login Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Login_2.jpg)
+[Login Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Login.jpg)
 
-![Login Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Login_2.jpg)
+![Login Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Login.jpg)
 
-[Login Validation Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Login_Validation.jpg)
+[Login Validation Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Login_Validation.jpg)
 
-![Login Validation Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Login_Validation.jpg)
+![Login Validation Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Login_Validation.jpg)
 
-[Register Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Register.jpg)
+[Register Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Register.jpg)
 
-![Register Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Register.jpg)
+![Register Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Register.jpg)
 
-[Maps MashUp Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/MashUp_List.jpg)
+[Take Photo/Upload Photo from Gallery](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/UploadPic.jpg)
 
-![Maps MashUp Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/MashUp_List.jpg)
+![Take Photo/Upload Photo from Gallery](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/UploadPic.jpg)
 
-[Basic Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Basic_Map1.jpg)
+[Select Photo from Gallery](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Gallery_Upload.jpg)
 
-![Basic Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Basic_Map1.jpg)
+![Select Photo from Gallery](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Gallery_Upload.jpg)
 
-[Circles Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Circles_Maps.jpg)
+[Home Page - User Image](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Home_UserImage2.jpg)
 
-![Circles Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Circles_Maps.jpg)
+![Home Page - User Image](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Home_UserImage2.jpg)
 
-[Ground Overlays Map 1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverLay_1.jpg)
+[Home Page - Location Image](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Home_LocationImage.jpg)
 
-![Ground Overlays Map 1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverLay_1.jpg)
+![Home Page - Location Image](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Home_LocationImage.jpg)
 
-[Ground Overlays Map 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverlay_2.jpg)
-
-![Ground Overlays Map 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GroundOverlay_2.jpg)
-
-[Street and Panorama Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Panorama_2.jpg)
-
-![Street and Panorama Map](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Panorama_2.jpg)
-
-[Styled Map - Night View](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Night_Map.jpg)
-
-![Styled Map - Night View](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Night_Map.jpg)
-
-[Styled Map - Retro View](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Retro_Map.jpg)
-
-![Styled Map - Retro View](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/Retro_Map.jpg)
 
 ***
-Smart watch application - Android Wear Map
+Smart Watch application - Android Wear Map
 
-[Smart Watch Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/SmartWatch_Icon.JPG)
+[Smart Watch Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/smartwatch.png)
 
-![Smart Watch Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/SmartWatch_Icon.JPG)
+![Smart Watch Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/smartwatch.png)
 
-[Smart Watch MashUp Maps](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/SmartWatch_Map.JPG)
+[Smart Watch Google Locate Me](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/SmartWatch_Icon.JPG)
 
-![Smart Watch MashUp Maps](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/SmartWatch_Map.JPG)
+![Smart Watch Google Locate Me](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/SmartWatch_Icon.JPG)
+
+[Smart Watch Home](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/SmartWatch_Home.JPG)
+
+![Smart Watch Home](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/SmartWatch_Home.JPG)
+
+[Smart Watch Quit Application](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/SmartWatch_QuitApp.JPG)
+
+![Smart Watch Quit Application](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/SmartWatch_QuitApp.JPG)
