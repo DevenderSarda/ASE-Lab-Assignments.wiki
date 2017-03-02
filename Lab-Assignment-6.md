@@ -1,4 +1,4 @@
-**ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 5**
+**ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 6**
 
 **Name: DEVENDER SARDA**
 
@@ -7,9 +7,18 @@
 **UMKC Student ID: 16243492**
 ***
 
-Created an Android Phone and smart watch application [Google Locate Me, Android Wear Map] using Google Maps API. Added functionality to help user register by giving details like Name, Email, User Image, Location Image (Surroundings), User location.
+1. Develop a Cardboard App: 360 Video Viewer with an additional feature such as 
 
-When the user logs in the application, user is pin-pointed to home location on google maps and also shows the profile image and location image which was provided during registration. User can switch the image to either location or user image and has control over transparency of the image
+a. Spatial Audio
+b. Head Tracking
+c. User input event handling
+d. Game
+
+Developed an application "Virtual Reality Play" which gives user an option to chose from 3 features:
+
+1. Image Viewer with Spatial Audio
+2. The Game, which has head tracking and user input handling functionality
+3. 360 Video Viewer which plays a preloaded virtual reality video, giving user an experience of 360 Video.
 
 ***
 
