@@ -33,37 +33,45 @@ Developed an application "Virtual Reality Play" which gives user an option to ch
 
 ![Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/virtualrealityplay.png)
 
-[Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Application_Screen.jpg)
+[Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/PhoneApplicationIcon.jpg)
 
-![Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Application_Screen.jpg)
+![Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/PhoneApplicationIcon.jpg)
 
-[Login Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Login.jpg)
+[Home Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/ApplicationHome.jpg)
 
-![Login Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Login.jpg)
+![Home Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/ApplicationHome.jpg)
 
-[Login Validation Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Login_Validation.jpg)
+[Photo Viewer Spatial Audio](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/360VideoAudioViewer4.jpg)
 
-![Login Validation Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Login_Validation.jpg)
+![Photo Viewer Spatial Audio](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/360VideoAudioViewer4.jpg)
 
-[Register Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Register.jpg)
+![Photo Viewer Spatial Audio](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/360VideoAudioViewer2.jpg)
 
-![Register Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Register.jpg)
+![Photo Viewer Spatial Audio](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/360VideoAudioViewer1.jpg)
 
-[Take Photo/Upload Photo from Gallery](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/UploadPic.jpg)
+[Photo Viewer Spatial Audio](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/360VideoAudioViewer4.jpg)
 
-![Take Photo/Upload Photo from Gallery](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/UploadPic.jpg)
+![Photo Viewer Spatial Audio](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/360VideoAudioViewer4.jpg)
 
-[Select Photo from Gallery](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Gallery_Upload.jpg)
+[Audio Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/SpatialAudioCode.JPG)
 
-![Select Photo from Gallery](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Gallery_Upload.jpg)
+![Audio Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/SpatialAudioCode.JPG)
 
-[Home Page - User Image](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Home_UserImage2.jpg)
+[The Game](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/Game1.jpg)
 
-![Home Page - User Image](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Home_UserImage2.jpg)
+![The Game](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/Game1.jpg)
 
-[Home Page - Location Image](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Home_LocationImage.jpg)
+![The Game](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/Game2.jpg)
 
-![Home Page - Location Image](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Home_LocationImage.jpg)
+[360 Video Viewer](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/VideoViewer1.jpg)
+
+![360 Video Viewer](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/VideoViewer1.jpg)
+
+![360 Video Viewer](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/VideoViewer2.jpg)
+
+[User Input Event Handling](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/UserInputEventHandlingCode.JPG)
+
+![User Input Event Handling]https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/UserInputEventHandlingCode.JPG)
 
 
 ***
