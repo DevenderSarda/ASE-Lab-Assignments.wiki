@@ -71,7 +71,7 @@ Developed an application "Virtual Reality Play" which gives user an option to ch
 
 [User Input Event Handling](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/UserInputEventHandlingCode.JPG)
 
-![User Input Event Handling]https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/UserInputEventHandlingCode.JPG)
+![User Input Event Handling](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/UserInputEventHandlingCode.JPG)
 
 
 ***
