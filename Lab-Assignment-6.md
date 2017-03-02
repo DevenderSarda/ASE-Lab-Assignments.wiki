@@ -10,14 +10,21 @@
 1. Develop a Cardboard App: 360 Video Viewer with an additional feature such as 
 
 a. Spatial Audio
+
 b. Head Tracking
+
 c. User input event handling
+
 d. Game
+
+Answer: 
 
 Developed an application "Virtual Reality Play" which gives user an option to chose from 3 features:
 
 1. Image Viewer with Spatial Audio
+
 2. The Game, which has head tracking and user input handling functionality
+
 3. 360 Video Viewer which plays a preloaded virtual reality video, giving user an experience of 360 Video.
 
 ***
