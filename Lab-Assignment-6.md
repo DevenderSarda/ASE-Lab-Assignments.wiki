@@ -29,13 +29,9 @@ Developed an application "Virtual Reality Play" which gives user an option to ch
 
 ***
 
-[Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/applicationicon.png)
+[Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/virtualrealityplay.png)
 
-![Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/applicationicon.png)
-
-[Google Maps Android API](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GoogleMapAPI_Key.png)
-
-![Google Maps Android API](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/GoogleMapAPI_Key.png)
+![Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/virtualrealityplay.png)
 
 [Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%205/Documentation/Application_Screen.jpg)
 
