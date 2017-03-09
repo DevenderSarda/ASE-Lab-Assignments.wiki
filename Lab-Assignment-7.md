@@ -28,7 +28,7 @@ Please find the below screenshots:
 
 ![Web Home Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Home.png)
 
-![Web Playlist Tab](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Playlist.png)
+[Web Playlist Tab](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Playlist.png)
 
 ![Web Playlist Tab](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Playlist.png)
 
@@ -52,5 +52,20 @@ Please find the below screenshots:
 
 ![Phone Playlist](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Playlist.jpeg)
 
+[Phone Explore](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Explore.jpeg)
+
+![Phone Explore](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Explore.jpeg)
+
+[Login Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Login-wireframe.JPG)
+
+![Login Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Login-wireframe.JPG)
+
+[Register Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register-wireframe.JPG)
+
+![Register Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register-wireframe.JPG)
+
+[Home Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Home-wireframe.JPG)
+
+![Home Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Home-wireframe.JPG)
 
 ***
