@@ -1,4 +1,4 @@
-**ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 6**
+**ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 7**
 
 **Name: DEVENDER SARDA**
 
@@ -7,35 +7,18 @@
 **UMKC Student ID: 16243492**
 ***
 
-1. Develop a Cardboard App: 360 Video Viewer with an additional feature such as 
+Developed a hybrid ionic framework application using Angular JS, Cordova. Learnt how to implement and use ionic tags along with HTML5 to develop a responsive hybrid application. 
 
-a. Spatial Audio
+Used YouTube API and Google Chrome Text to Speech web services to create a mashup hybrid application. The application gets top 50 videos based on views. The Text to speech Api converts the searched text to speech to give user hands free experience. 
 
-b. Head Tracking
-
-c. User input event handling
-
-d. Game
-
-Answer: 
-
-Developed an application "Virtual Reality Play" which gives user an option to chose from 3 features:
-
-1. Image Viewer with Spatial Audio
-
-2. The Game, which has head tracking and user input handling functionality
-
-3. 360 Video Viewer which plays a preloaded virtual reality video, giving user an experience of 360 Video.
+Designed the wireframes using creately tool. And tested the application using karma and jasmine.
+Please find the below screenshots:
 
 ***
 
-[Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/virtualrealityplay.png)
+[Web Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Login.JPG)
 
-![Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/virtualrealityplay.png)
-
-[Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/PhoneApplicationIcon.jpg)
-
-![Phone Application Icon](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/PhoneApplicationIcon.jpg)
+![Web Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Login.JPG)
 
 [Home Screen](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/ApplicationHome.jpg)
 
