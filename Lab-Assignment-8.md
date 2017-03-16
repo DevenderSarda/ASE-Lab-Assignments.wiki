@@ -7,30 +7,44 @@
 **UMKC Student ID: 16243492**
 ***
 
-Developed a hybrid ionic framework application using Angular JS, Cordova. Learnt how to implement and use ionic tags along with HTML5 to develop a responsive hybrid application. 
+**Complete the following tasks
 
-Used YouTube API and Google Chrome Text to Speech web services to create a mashup hybrid application. The application gets top 50 videos based on views. The Text to speech Api converts the searched text to speech to give user hands free experience. 
+**Extend your application created in Lab tutorial 7 with the following: 
 
-Designed the wireframes using creately tool. And tested the application using karma and jasmine.
-Please find the below screenshots:
+*Use at least one cordova plugin related to your project
+*Use Yslow to analyse the performance of all your htmls
+*Deploy your application to your android device 
+
+Implemented a total of 3 cordova plugins in the existing application. The barcode plugin accesses the camera to scan the QR code to reveal URL, text, Vcard, SMS, Call, Geo Location, event, email and Wifi. The other two plugins get the application availability and application version number by accessing phone software.
+
+The application was analysed using Yslow to understand the rendering and performance drawbacks. The application was deployed on android phone named: YouTubeApp
 
 ***
 
-[Web Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Login.JPG)
+[BarCode Plugin - Camera Permissions](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_CameraPermission.png)
 
-![Web Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Login.JPG)
+![BarCode Plugin - Camera Permissions](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_CameraPermission.png)
 
-[Web Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Register.png)
+[BarCode - Scan QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_Scan.png)
 
-![Web Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Register.png)
+![BarCode - Scan QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_Scan.png)
 
-[Web Home Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Home.png)
+[BarCode - URL Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL2.png)
 
-![Web Home Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Home.png)
+![BarCode - URL Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL2.png)
 
-[Web Playlist Tab](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Playlist.png)
+[BarCode - URL Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL.png)
 
-![Web Playlist Tab](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Playlist.png)
+![BarCode - URL Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL.png)
+
+[BarCode - VCard Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard1.png)
+
+![BarCode - VCard Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard1.png)
+
+[BarCode - VCard Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard2.png)
+
+![BarCode - VCard Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard2.png)
+
 
 [Web Explore Tab](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Explore.png)
 
