@@ -12,7 +12,9 @@
 **Extend your application created in Lab tutorial 7 with the following: 
 
 *Use at least one cordova plugin related to your project
+
 *Use Yslow to analyse the performance of all your htmls
+
 *Deploy your application to your android device 
 
 Implemented a total of 3 cordova plugins in the existing application. The barcode plugin accesses the camera to scan the QR code to reveal URL, text, Vcard, SMS, Call, Geo Location, event, email and Wifi. The other two plugins get the application availability and application version number by accessing phone software.
