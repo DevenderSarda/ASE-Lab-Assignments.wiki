@@ -47,18 +47,25 @@ The application was analysed using Yslow to understand the rendering and perform
 
 ![BarCode - VCard Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard2.png)
 
+[Cordova BarCode Scanner Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_BarCodeScanner.JPG)
 
-[Web Explore Tab](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Explore.png)
+![Cordova BarCode Scanner Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_BarCodeScanner.JPG)
 
-![Web Explore Tab](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Web-Explore.png)
+[Cordova App Availability](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppAvailability.png)
 
-[Phone Login](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Login.jpeg)
+![Cordova App Availability](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppAvailability.png)
 
-![Phone Login](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Login.jpeg)
+[Cordova App Availability Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppAvailability.JPG)
 
-[Phone Register](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Register.jpeg)
+![Cordova App Availability Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppAvailability.JPG)
 
-![Phone Register](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Register.jpeg)
+[Cordova App Version](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppVersion.png)
+
+![Cordova App Version](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppVersion.png)
+
+[Cordova App Version Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppVersion.JPG)
+
+![Cordova App Version Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppVersion.JPG)
 
 [Phone Search](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Search.jpeg)
 
