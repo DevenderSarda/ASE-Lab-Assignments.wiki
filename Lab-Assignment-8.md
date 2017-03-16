@@ -7,15 +7,16 @@
 **UMKC Student ID: 16243492**
 ***
 
-**Complete the following tasks
+**Complete the following tasks**
 
-**Extend your application created in Lab tutorial 7 with the following: 
+**Extend your application created in Lab tutorial 7 with the following:**
 
 *Use at least one cordova plugin related to your project
 
 *Use Yslow to analyse the performance of all your htmls
 
-*Deploy your application to your android device 
+*Deploy your application to your android device
+***
 
 Implemented a total of 3 cordova plugins in the existing application. The barcode plugin accesses the camera to scan the QR code to reveal URL, text, Vcard, SMS, Call, Geo Location, event, email and Wifi. The other two plugins get the application availability and application version number by accessing phone software.
 
@@ -67,34 +68,16 @@ The application was analysed using Yslow to understand the rendering and perform
 
 ![Cordova App Version Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppVersion.JPG)
 
-[Phone Search](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Search.jpeg)
+[YSlow Performance Report - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Login.png)
 
-![Phone Search](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Search.jpeg)
+![YSlow Performance Report - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Login.png)
 
-[Phone Playlist](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Playlist.jpeg)
+[YSlow Performance Report - Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Register.png)
 
-![Phone Playlist](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Playlist.jpeg)
+![YSlow Performance Report - Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Register.png)
 
-[Phone Explore](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Explore.jpeg)
+[YSlow Performance Report - Cordova Plugin Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_CordovaPlugIn.png)
 
-![Phone Explore](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Phone-Explore.jpeg)
-
-[Login Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Login-wireframe.JPG)
-
-![Login Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Login-wireframe.JPG)
-
-[Register Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register-wireframe.JPG)
-
-![Register Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Register-wireframe.JPG)
-
-[Home Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Home-wireframe.JPG)
-
-![Home Wire Frame](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/Home-wireframe.JPG)
-
-Unit Test Cases
-
-[Unit Test Cases - Documentation](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/unittestcases.JPG)
-
-![Unit Test Cases - Documentation](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%207/Documentation/unittestcases.JPG)
+![YSlow Performance Report - Cordova Plugin Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_CordovaPlugIn.png)
 
 ***
