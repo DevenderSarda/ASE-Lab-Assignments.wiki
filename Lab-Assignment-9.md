@@ -1,1 +1,83 @@
-ff
+**ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 9**
+
+**Name: DEVENDER SARDA**
+
+**CLASS ID: 82**
+
+**UMKC Student ID: 16243492**
+***
+
+**Complete the following tasks**
+
+**Extend your application created in Lab tutorial 7 with the following:**
+
+*Use at least one cordova plugin related to your project
+
+*Use Yslow to analyse the performance of all your htmls
+
+*Deploy your application to your android device
+***
+
+Implemented a total of 3 cordova plugins in the existing application. The barcode plugin accesses the camera to scan the QR code to reveal URL, text, Vcard, SMS, Call, Geo Location, event, email and Wifi. The other two plugins get the application availability and application version number by accessing phone software.
+
+The application was analysed using Yslow to understand the rendering and performance drawbacks. The application was deployed on android phone named: YouTubeApp
+
+***
+
+[BarCode Plugin - Camera Permissions](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_CameraPermission.png)
+
+![BarCode Plugin - Camera Permissions](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_CameraPermission.png)
+
+[BarCode - Scan QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_Scan.png)
+
+![BarCode - Scan QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_Scan.png)
+
+[BarCode - URL Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL2.png)
+
+![BarCode - URL Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL2.png)
+
+[BarCode - URL Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL.png)
+
+![BarCode - URL Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL.png)
+
+[BarCode - VCard Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard1.png)
+
+![BarCode - VCard Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard1.png)
+
+[BarCode - VCard Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard2.png)
+
+![BarCode - VCard Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard2.png)
+
+[Cordova BarCode Scanner Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_BarCodeScanner.JPG)
+
+![Cordova BarCode Scanner Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_BarCodeScanner.JPG)
+
+[Cordova App Availability](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppAvailability.png)
+
+![Cordova App Availability](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppAvailability.png)
+
+[Cordova App Availability Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppAvailability.JPG)
+
+![Cordova App Availability Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppAvailability.JPG)
+
+[Cordova App Version](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppVersion.png)
+
+![Cordova App Version](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppVersion.png)
+
+[Cordova App Version Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppVersion.JPG)
+
+![Cordova App Version Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppVersion.JPG)
+
+[YSlow Performance Report - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Login.png)
+
+![YSlow Performance Report - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Login.png)
+
+[YSlow Performance Report - Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Register.png)
+
+![YSlow Performance Report - Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Register.png)
+
+[YSlow Performance Report - Cordova Plugin Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_CordovaPlugIn.png)
+
+![YSlow Performance Report - Cordova Plugin Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_CordovaPlugIn.png)
+
+***
