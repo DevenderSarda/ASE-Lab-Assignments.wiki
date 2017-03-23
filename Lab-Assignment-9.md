@@ -7,77 +7,56 @@
 **UMKC Student ID: 16243492**
 ***
 
-**Complete the following tasks**
+**Using Node.js Express Framework, complete the following tasks.**
 
-**Extend your application created in Lab tutorial 7 with the following:**
+1. Create a Private REST service that is Mashup of at least two public REST services. 
 
-*Use at least one cordova plugin related to your project
+2. Use this private web service in your web/mobile/hybrid application.
 
-*Use Yslow to analyse the performance of all your htmls
+3. Try to use a different web service and create some good use case.
 
-*Deploy your application to your android device
-***
-
-Implemented a total of 3 cordova plugins in the existing application. The barcode plugin accesses the camera to scan the QR code to reveal URL, text, Vcard, SMS, Call, Geo Location, event, email and Wifi. The other two plugins get the application availability and application version number by accessing phone software.
-
-The application was analysed using Yslow to understand the rendering and performance drawbacks. The application was deployed on android phone named: YouTubeApp
+4. Application should have good UI/UX.
 
 ***
 
-[BarCode Plugin - Camera Permissions](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_CameraPermission.png)
+Created a Node Mashup project which uses an user-defined private service that consists of these 2 public REST services:
 
-![BarCode Plugin - Camera Permissions](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_CameraPermission.png)
+1. NutritionIX API - Takes Food Name as input and gives out calories, total fat and nutritional information as output.
 
-[BarCode - Scan QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_Scan.png)
+2. Google Knowledge Search API - Takes Food Name as input and gives Description, Image and Wiki link as output.
 
-![BarCode - Scan QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_Scan.png)
+***
 
-[BarCode - URL Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL2.png)
+[NutritionIX API Details](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NutritionIX.png)
 
-![BarCode - URL Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL2.png)
+![NutritionIX API Details](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NutritionIX.png)
 
-[BarCode - URL Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL.png)
+[Google Knowledge Search API Deatils](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/GoogleKnowledgeSearchAPIKEY.png)
 
-![BarCode - URL Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_URL.png)
+![Google Knowledge Search API Deatils](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/GoogleKnowledgeSearchAPIKEY.png)
 
-[BarCode - VCard Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard1.png)
+[Application Home page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/HomePage.png)
 
-![BarCode - VCard Scanned QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard1.png)
+![Application Home page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/HomePage.png)
 
-[BarCode - VCard Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard2.png)
+[Food Details 1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/FoodSearch.png)
 
-![BarCode - VCard Details encoded in QR Code](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/BarCode_VCard2.png)
+![Food Details 1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/FoodSearch.png)
 
-[Cordova BarCode Scanner Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_BarCodeScanner.JPG)
+[Food Details 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/FoodSearch2.png)
 
-![Cordova BarCode Scanner Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_BarCodeScanner.JPG)
+![Food Details 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/FoodSearch2.png)
 
-[Cordova App Availability](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppAvailability.png)
+[Node Service](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NodeService.png)
 
-![Cordova App Availability](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppAvailability.png)
+![Node Service](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NodeService.png)
 
-[Cordova App Availability Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppAvailability.JPG)
+[Private Service - Code snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NodeWebServiceCode.png)
 
-![Cordova App Availability Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppAvailability.JPG)
+![Private Service - Code snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NodeWebServiceCode.png)
 
-[Cordova App Version](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppVersion.png)
+[App.js - Code snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/App.png)
 
-![Cordova App Version](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Cordova_AppVersion.png)
-
-[Cordova App Version Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppVersion.JPG)
-
-![Cordova App Version Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/Code_AppVersion.JPG)
-
-[YSlow Performance Report - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Login.png)
-
-![YSlow Performance Report - Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Login.png)
-
-[YSlow Performance Report - Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Register.png)
-
-![YSlow Performance Report - Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_Register.png)
-
-[YSlow Performance Report - Cordova Plugin Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_CordovaPlugIn.png)
-
-![YSlow Performance Report - Cordova Plugin Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%208/Documentation/YSlow_CordovaPlugIn.png)
+![App.js - Code snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/App.png)
 
 ***
