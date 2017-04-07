@@ -23,3 +23,5 @@ Lab Assignment 8: https://github.com/DevenderSarda/ASE-Lab-Assignments/wiki/Lab-
 Lab Assignment 9: https://github.com/DevenderSarda/ASE-Lab-Assignments/wiki/Lab-Assignment-9
 
 Lab Assignment 10: https://github.com/DevenderSarda/ASE-Lab-Assignments/wiki/Lab-Assignment-10
+
+Hosted Link: http://sample-env-1.kunup9cpry.us-west-2.elasticbeanstalk.com/
