@@ -7,56 +7,38 @@
 **UMKC Student ID: 16243492**
 ***
 
-**Using Node.js Express Framework, complete the following tasks.**
+Created a Web Application which uses a private service to connect to MongoDB - MLab through Node JS and Express JS:
 
-1. Create a Private REST service that is Mashup of at least two public REST services. 
+1. Web Application performs CRUD operations on MongoDB database.
 
-2. Use this private web service in your web/mobile/hybrid application.
+2. Deployed the application on AWS. Here goes the link:
 
-3. Try to use a different web service and create some good use case.
-
-4. Application should have good UI/UX.
+**http://sample-env-1.kunup9cpry.us-west-2.elasticbeanstalk.com/**
 
 ***
 
-Created a Node Mashup project which uses an user-defined private service that consists of these 2 public REST services:
+[Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/Login.png)
 
-1. NutritionIX API - Takes Food Name as input and gives out calories, total fat and nutritional information as output.
+![Login Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/Login.png)
 
-2. Google Knowledge Search API - Takes Food Name as input and gives Description, Image and Wiki link as output.
+[Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/Register.png)
 
-***
+![Register Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/Register.png)
 
-[NutritionIX API Details](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NutritionIX.png)
+[User Profile Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/Profile.png)
 
-![NutritionIX API Details](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NutritionIX.png)
+![User Profile Page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/Profile.png)
 
-[Google Knowledge Search API Deatils](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/GoogleKnowledgeSearchAPIKEY.png)
+[Private Service - Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/PrivateService.png)
 
-![Google Knowledge Search API Deatils](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/GoogleKnowledgeSearchAPIKEY.png)
+![Private Service - Code Snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/PrivateService.png)
 
-[Application Home page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/HomePage.png)
+[AWS Environment](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/AWS.png)
 
-![Application Home page](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/HomePage.png)
+![AWS Environment](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%2010/Documentation/AWS.png)
 
-[Food Details 1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/FoodSearch.png)
+**AWS Hosted Link**
 
-![Food Details 1](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/FoodSearch.png)
-
-[Food Details 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/FoodSearch2.png)
-
-![Food Details 2](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/FoodSearch2.png)
-
-[Node Service](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NodeService.png)
-
-![Node Service](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NodeService.png)
-
-[Private Service - Code snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NodeWebServiceCode.png)
-
-![Private Service - Code snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/NodeWebServiceCode.png)
-
-[App.js - Code snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/App.png)
-
-![App.js - Code snippet](https://github.com/DevenderSarda/ASE-Lab-Assignments/blob/master/Lab%20Assignment%209/Documentation/App.png)
+http://sample-env-1.kunup9cpry.us-west-2.elasticbeanstalk.com/
 
 ***
